@@ -192,6 +192,11 @@ Guna bila sebahagian penyantun dah bantu. Nada: "sekadar memaklumkan… jika ada
 ① stiker salam Jumaat → ② ayat pembuka pendek ("ada sesuatu khas untuk Kak..") → ③ video khas sebut nama → ④ video selawat → ⑤ doa panjang (bold) → ⑥ stiker QR tanpa ayat (langkau untuk yang dah bantu).
 Hari ni hanya mendoakan; QR di hujung secara senyap, bukan dengan ayat minta.
 
+## 9I. Terima kasih ikut jenis sumbangan
+- Bayar penuh: "semua ni asbab daripada Kak".
+- Sebahagian (RM50/RM100): JANGAN kata "semua"; guna "dalam timbunan barang ni, ada bahagian daripada Kak sekali.. sikit2 dari ramai insan baik, jadilah dapur anak2 penuh semula" + doa "berkatilah setiap ringgit yang Kak kongsikan".
+- Jangan sebut jumlah RM penyantun dalam ayat (elak rasa dibanding).
+
 ## 10. Jamuan Jumaat (templat)
 Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri & semak matematik.
 
