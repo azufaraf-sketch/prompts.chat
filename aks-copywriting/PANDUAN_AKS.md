@@ -203,6 +203,16 @@ Hari ni hanya mendoakan; QR di hujung secara senyap, bukan dengan ayat minta.
 - Hargai kedua-dua: "Kalau Kak pernah bersama… terima kasih; kalau belum, doa Kak pun dah besar ertinya".
 - Jangan guna "sekali lagi" (tak semua pernah bantu). Beri pilihan kecil (seekor ayam / sepapan telur).
 
+## 9K. Cara masukkan hadis / ayat Quran (KAEDAH CIKGU — wajib)
+- JANGAN tulis gaya ceramah: "Rasulullah SAW bersabda: …" / "Allah SWT berfirman: …".
+- Sampaikan santai macam bersembang, bukan mengajar atau mengajak:
+  - "Tadi saya teringat satu ayat dalam Surah …, mungkin Kak pun pernah dengar.."
+  - "Saya selalu pegang satu hadis ni Kak, mungkin Kak pun pernah dengar.."
+  - "Ada satu ayat yang selalu buat saya tenang Kak.."
+- Akhiri dengan perasaan cikgu sendiri ("sejuk hati saya bila ingat…", "itulah yang buat kami kuat…").
+- Guna dalil sahih sahaja; elak kata-kata yang sumbernya diragui (cth. petikan "Imam Syafi'i" di media sosial). Elak hadis yang sebut "sedekah".
+- Bank dalil (putar): Tirmizi (memberi makan orang berpuasa — dah pernah guna), Bukhari (menanggung anak yatim, dua jari), Surah al-Insan 8-9, Muslim (Allah menolong yang menolong), Saba' 39 (Allah menggantikan).
+
 ## 10. Jamuan Jumaat (templat)
 Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri & semak matematik.
 
