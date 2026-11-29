@@ -270,3 +270,6 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 | 29/11/2026 | Terima kasih barang invois 25/11 RM1,000.80 sampai – v1 | Kak.. 🥹 Alhamdulillah | pembekal hantar, dapur terisi semula | penuhkan rumah dengan rezeki, tenang, berkat |
 | 29/11/2026 | v2 group | Alhamdulillah.. | selamat dihantar, jadi makan minum 201 anak | gandakan rezeki, pelihara |
 | 29/11/2026 | v3 ringkas | Kak.. tengoklah ni | dah sampai | balas yang lebih baik |
+| 29/11/2026 | Sahur & iftar Isnin 30/11 (20 Jamadilakhir) v1 | Assalamualaikum Kak.. | tarikh, cikgu usahakan | murah rezeki |
+| 29/11/2026 | v2 | Kak.. 🥹 | hadis pahala memberi makan orang berpuasa | tetap doakan |
+| 29/11/2026 | v3 | Kak.. salam | ringkas "boleh bantu sikit?" | Jazakallahu khairan |
