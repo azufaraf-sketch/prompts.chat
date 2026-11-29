@@ -262,3 +262,6 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 | 26/11/2026 (malam) | v2 | Assalamualaikum Kak.. | penyantun dalam doa anak2 | Aamiin ya Rabb |
 | 26/11/2026 (malam) | v3 ringkas | salam malam Jumaat | Qiamulail | doakan kanvas |
 | 27/11/2026 | Doa Jumaat (video nama + selawat + QR) | Assalamualaikum Kak.. ada sesuatu khas | Quran & selawat khas | ampun, cahaya rumah, pahala arwah, naungan Arasy |
+| 29/11/2026 | Terima kasih barang invois 25/11 RM1,000.80 sampai – v1 | Kak.. 🥹 Alhamdulillah | pembekal hantar, dapur terisi semula | penuhkan rumah dengan rezeki, tenang, berkat |
+| 29/11/2026 | v2 group | Alhamdulillah.. | selamat dihantar, jadi makan minum 201 anak | gandakan rezeki, pelihara |
+| 29/11/2026 | v3 ringkas | Kak.. tengoklah ni | dah sampai | balas yang lebih baik |
