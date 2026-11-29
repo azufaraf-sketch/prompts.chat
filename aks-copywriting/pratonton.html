@@ -1547,7 +1547,7 @@ DRAFTS.forEach((d,i)=>{
   card.innerHTML=`<div class="label">${esc(d.label)}</div>
   <div class="chat"><div class="bubble">${waToHtml(txt)}<span class="time">${txt.length} aksara</span></div></div>
   <details class="raw"><summary>Lihat kod WhatsApp (ada bintang *)</summary><div class="rawtext" id="raw-${i}">${esc(txt)}</div></details>
-  <div class="actions"><button id="copy-${i}" type="button" data-mode="wa">Salin untuk WhatsApp</button><button id="copytg-${i}" type="button" data-mode="tg" class="alt">Salin untuk Group Telegram</button><span class="status" id="st-${i}"></span></div>`;
+  <div class="actions"><button id="copy-${i}" type="button" data-mode="wa">Salin → tampal di WhatsApp</button><button id="copytg-${i}" type="button" data-mode="tg" class="alt">Salin → tampal di Telegram (bintang kekal)</button><span class="status" id="st-${i}"></span></div>`;
   list.appendChild(card);
   card.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
     const st=card.querySelector(".status");
