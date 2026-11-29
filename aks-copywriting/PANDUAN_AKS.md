@@ -197,6 +197,12 @@ Hari ni hanya mendoakan; QR di hujung secara senyap, bukan dengan ayat minta.
 - Sebahagian (RM50/RM100): JANGAN kata "semua"; guna "dalam timbunan barang ni, ada bahagian daripada Kak sekali.. sikit2 dari ramai insan baik, jadilah dapur anak2 penuh semula" + doa "berkatilah setiap ringgit yang Kak kongsikan".
 - Jangan sebut jumlah RM penyantun dalam ayat (elak rasa dibanding).
 
+## 9J. Penyantun lama yang diam (campuran pernah bantu / belum)
+- Buka dengan sambung semula hubungan: "Lama juga saya tak menyapa Kak.. moga sihat sejahtera" / "Dah lama kita tak bersembang..".
+- JANGAN sebut dia diam / tak balas / tak bantu (elak rasa bersalah).
+- Hargai kedua-dua: "Kalau Kak pernah bersama… terima kasih; kalau belum, doa Kak pun dah besar ertinya".
+- Jangan guna "sekali lagi" (tak semua pernah bantu). Beri pilihan kecil (seekor ayam / sepapan telur).
+
 ## 10. Jamuan Jumaat (templat)
 Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri & semak matematik.
 
