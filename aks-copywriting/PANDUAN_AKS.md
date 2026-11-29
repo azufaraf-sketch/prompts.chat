@@ -213,6 +213,10 @@ Hari ni hanya mendoakan; QR di hujung secara senyap, bukan dengan ayat minta.
 - Guna dalil sahih sahaja; elak kata-kata yang sumbernya diragui (cth. petikan "Imam Syafi'i" di media sosial). Elak hadis yang sebut "sedekah".
 - Bank dalil (putar): Tirmizi (memberi makan orang berpuasa — dah pernah guna), Bukhari (menanggung anak yatim, dua jari), Surah al-Insan 8-9, Muslim (Allah menolong yang menolong), Saba' 39 (Allah menggantikan).
 
+## 9L. Nama contoh dalam draf
+- Setiap draf guna nama Malaysia yang berbeza-beza (Tuan Azlan, Kak Rosnah, Puan Noraini, Tuan Haji Kamal…), bukan "Kak Rahmah" sahaja — cikgu kongsi draf dengan sahabat lain.
+- Halaman pratonton: kotak nama kosong = nama rawak berbeza bagi setiap draf; butang "Tukar nama rawak".
+
 ## 10. Jamuan Jumaat (templat)
 Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri & semak matematik.
 

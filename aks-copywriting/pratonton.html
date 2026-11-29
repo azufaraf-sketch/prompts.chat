@@ -61,10 +61,11 @@ textarea.fallback{width:100%;min-height:120px;font:inherit;font-size:.85rem}
   <section class="card" aria-label="Nama penyantun">
     <div class="label">Tukar nama penyantun (untuk blast)</div>
     <div class="names">
-      <label for="nama">Nama penuh<input id="nama" type="text" value="Kak Rahmah"></label>
-      <label for="panggil">Panggilan ringkas<input id="panggil" type="text" value="Kak"></label>
+      <label for="nama">Nama penuh<input id="nama" type="text" value="" placeholder="Kosong = nama rawak"></label>
+      <label for="panggil">Panggilan ringkas<input id="panggil" type="text" value="" placeholder="cth. Tuan / Kak"></label>
     </div>
-    <p class="status">Ayat yang ada nama akan bertukar terus. Contoh: "Tuan Haji Hamid" + "Tuan Haji".</p>
+    <div class="actions"><button id="rawak" type="button" class="alt">Tukar nama rawak</button></div>
+    <p class="status">Biar kosong: setiap draf guna nama rawak yang berbeza. Taip nama: semua draf guna nama tu. Contoh: "Tuan Haji Hamid" + "Tuan Haji".</p>
   </section>
   <main id="list" class="wrap" style="padding:0"></main>
 </div>
@@ -1531,11 +1532,16 @@ function waToHtml(s){return esc(s).replace(/\*([^*\n]+)\*/g,"<strong>$1</strong>
 
 const list=document.getElementById("list");
 const namaEl=document.getElementById("nama"), pEl=document.getElementById("panggil");
-function T(d){return d.text.split("{NAMA}").join(namaEl.value.trim()||"Kak Rahmah").split("{P}").join(pEl.value.trim()||"Kak")}
+const NAMES=[["Tuan Azlan","Tuan"],["Kak Rosnah","Kak"],["Tuan Haji Kamal","Tuan Haji"],["Puan Noraini","Puan"],["Abang Rizal","Abang"],["Kak Zaleha","Kak"],["Tuan Faizal","Tuan"],["Hajah Rokiah","Hajah"],["Encik Shahrul","Encik"],["Kak Salmah","Kak"],["Tuan Haji Ismail","Tuan Haji"],["Puan Suhaila","Puan"],["Abang Hafiz","Abang"],["Kak Normah","Kak"],["Tuan Zulkifli","Tuan"],["Hajah Fatimah","Hajah"],["Encik Amirul","Encik"],["Kak Aishah","Kak"],["Tuan Hisham","Tuan"],["Puan Rohani","Puan"],["Ustaz Khairul","Ustaz"],["Kak Liza","Kak"],["Tuan Haji Yusof","Tuan Haji"],["Puan Mazlina","Puan"],["Abang Syukri","Abang"],["Kak Habibah","Kak"],["Tuan Razak","Tuan"],["Ustazah Nurul","Ustazah"],["Encik Nizam","Encik"],["Kak Ramlah","Kak"]];
+let order=[];function shuffle(){order=NAMES.map((_,i)=>i).sort(()=>Math.random()-0.5)}
+shuffle();
+function T(d,i){const typed=namaEl.value.trim();const pick=NAMES[order[i%order.length]];
+const n=typed||pick[0];const pv=pEl.value.trim()||(typed?typed.split(" ")[0]:pick[1]);
+return d.text.split("{NAMA}").join(n).split("{P}").join(pv)}
 function render(){
 list.innerHTML="";
 DRAFTS.forEach((d,i)=>{
-  const txt=T(d);
+  const txt=T(d,i);
   if(d.group){const h=document.createElement("h2");h.className="group";h.textContent=d.group;list.appendChild(h)}
   const card=document.createElement("section");card.className="card";
   card.innerHTML=`<div class="label">${esc(d.label)}</div>
@@ -1558,4 +1564,5 @@ DRAFTS.forEach((d,i)=>{
 }
 render();
 namaEl.addEventListener("input",render);pEl.addEventListener("input",render);
+document.getElementById("rawak").addEventListener("click",()=>{namaEl.value="";pEl.value="";shuffle();render()});
 </script>
