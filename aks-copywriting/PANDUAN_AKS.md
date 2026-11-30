@@ -293,3 +293,6 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 | 29/11/2026 | Sahur & iftar Isnin 30/11 (20 Jamadilakhir) v1 | Assalamualaikum Kak.. | tarikh, cikgu usahakan | murah rezeki |
 | 29/11/2026 | v2 | Kak.. 🥹 | hadis pahala memberi makan orang berpuasa | tetap doakan |
 | 29/11/2026 | v3 | Kak.. salam | ringkas "boleh bantu sikit?" | Jazakallahu khairan |
+| 30/11/2026 | Iftar Isnin kaswi + mata kucing RM410 v1 | Tuan.. 🥹 | mata kucing, zaman kampung; "sudi tak?" | rezeki manis & berkat |
+| 30/11/2026 | v2 | Puan.. 🥹 | RM2 seorang; jamu 10 anak ~RM20 | tetap doakan |
+| 30/11/2026 | v3 | Abang.. salam Isnin | teringat al-Insan; "jom sama2" | lapang dada, permudah urusan |
