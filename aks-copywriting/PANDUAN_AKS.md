@@ -298,7 +298,7 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 | 30/11/2026 | v3 | Abang.. salam Isnin | teringat al-Insan; "jom sama2" | lapang dada, permudah urusan |
 
 ## 11. Tajaan Persekolahan 2027
-- 93 pelajar rendah: lelaki 49, perempuan 44. Jumlah RM25,079 (harga ikut 2026 — sahkan pembekal).
+- Jumlah anak di Asrama 2027: 205 orang. 93 pelajar rendah: lelaki 49, perempuan 44. Jumlah RM25,079 (harga ikut 2026 — sahkan pembekal).
 - Kos seorang: lelaki RM255 (baju sekolah, PJ, mengaji, beg, kasut+stokin @RM50 + tali pinggang RM5); perempuan RM286 (5×RM50 + 2 set tudung @RM18).
 - Pilihan kecil: kasut+stokin / beg / sepasang baju RM50; set tudung RM18; tali pinggang RM5.
 - Surat rasmi (utama): aks-copywriting/Surat_Keperluan_Persekolahan_2027_Rasmi.pdf / .png
