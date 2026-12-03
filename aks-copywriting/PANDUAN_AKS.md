@@ -296,3 +296,12 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 | 30/11/2026 | Iftar Isnin kaswi + mata kucing RM410 v1 | Tuan.. 🥹 | mata kucing, zaman kampung; "sudi tak?" | rezeki manis & berkat |
 | 30/11/2026 | v2 | Puan.. 🥹 | RM2 seorang; jamu 10 anak ~RM20 | tetap doakan |
 | 30/11/2026 | v3 | Abang.. salam Isnin | teringat al-Insan; "jom sama2" | lapang dada, permudah urusan |
+
+## 11. Tajaan Persekolahan 2027
+- 93 pelajar rendah: lelaki 49, perempuan 44. Jumlah RM25,079 (harga ikut 2026 — sahkan pembekal).
+- Kos seorang: lelaki RM255 (baju sekolah, PJ, mengaji, beg, kasut+stokin @RM50 + tali pinggang RM5); perempuan RM286 (5×RM50 + 2 set tudung @RM18).
+- Pilihan kecil: kasut+stokin / beg / sepasang baju RM50; set tudung RM18; tali pinggang RM5.
+- Surat: aks-copywriting/Surat_Keperluan_Persekolahan_2027.pdf / .png
+- Kekuatan ayat lama (kekal): "3 tahun lepas terakhir ganti persalinan penuh", kos seorang pelajar, "sehelai baju pun", ilmu mengalir, "sebaya anak2 sahabat", "sesi sekolah baru akan dibuka".
+- Kelemahan ayat lama (elak): kira-kira tak sepadan (RM211×112=RM23,632 vs surat RM23,634; RM192×112=RM21,504 vs RM21,534; RM214×104=RM22,256 vs RM22,312; RM224×98=RM21,952 vs RM21,940), dua akaun dalam satu mesej, bergantung pada link katalog, campur hajat lain (musolla), "Bagilah sumbangan", "jariah", "Lillahitaala sumbangan".
+- Pelan: (1) surat + ayat + poster; (2) kemas kini "XX/93 anak dah ditaja"; (3) bilas "tinggal X anak"; (4) video anak cuba kasut/baju baru + terima kasih.
