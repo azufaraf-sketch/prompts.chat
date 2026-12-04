@@ -17,7 +17,7 @@
   .meta { display:flex; justify-content:space-between; margin-top:3mm; font-size:13.2px; }
   .to { line-height:1.3; }
   .to span { display:inline-block; width:62mm; border-bottom:1px solid #555; }
-  h1 { font-size:16.5px; margin:3mm 0 2.5mm; text-decoration:underline; letter-spacing:.01em; }
+  h1 { font-size:16.5px; margin:2mm 0 2mm; text-decoration:underline; letter-spacing:.01em; }
   p { font-size:13.2px; line-height:1.35; margin:0 0 1.7mm; text-align:justify; }
   ul { margin:0 0 2.2mm 5mm; padding:0; font-size:13.2px; line-height:1.45; }
   .hl { color:var(--accent); font-weight:700; }
@@ -32,7 +32,7 @@
   .kos { display:grid; grid-template-columns:1fr 1fr; gap:4mm; margin:2mm 0 2.4mm; }
   .kos div { border:2px solid var(--accent); background:#f4eefa; border-radius:6px; padding:1.8mm 3mm; text-align:center; font-size:13.5px; font-weight:600; }
   .kos b { font-weight:900; }
-  .kos big { display:block; font-size:30px; font-weight:900; color:var(--accent); line-height:1.15; }
+  .kos big { display:block; font-size:28px; font-weight:900; color:var(--accent); line-height:1.15; }
   .kos small { display:block; font-size:12px; font-weight:600; color:#444; margin-top:.3mm; }
   .ajak { text-align:center; font-size:15px; font-style:italic; font-weight:600; color:var(--accent); margin:2.6mm 0 0; padding:0 6mm; }
   .ajak::before, .ajak::after { content:"✦"; color:var(--gold); font-style:normal; margin:0 2.5mm; }
@@ -43,13 +43,20 @@
   .sigspace { height:9mm; width:60mm; border-bottom:1px dotted #555; margin:2mm 0 1.5mm; }
   .foot { margin-top:4mm; font-size:10.5px; color:#555; border-top:1px solid var(--line); padding-top:2mm; }
   .lh { display:block; width:100%; height:auto; }
-  .sig { display:block; width:58mm; height:auto; margin-top:1.5mm; }
+  .sig { display:block; width:54mm; height:auto; margin-top:1.5mm; }
   .web { display:inline-block; background:#111; color:#fff; border:1.5px solid var(--gold); border-radius:999px; padding:1.6mm 6mm; font-size:13.5px; font-weight:700; letter-spacing:.05em; margin-top:2mm; }
   .foot2 { display:flex; align-items:center; justify-content:space-between; gap:8mm; }
   .ziarah { flex:0 0 84mm; text-align:center; }
   .zq { text-align:center !important; font-size:14.5px; font-style:italic; font-weight:600; line-height:1.5; color:var(--accent); margin:0; }
   .ziarah b { font-weight:800; white-space:nowrap; }
   .ziarah span { color:var(--gold); font-style:normal; }
+  .page { display:flex; flex-direction:column; }
+  .rujuk { text-align:right; line-height:1.5; }
+  .orn { color:var(--gold); font-size:11px; line-height:1; letter-spacing:.5em; display:flex; align-items:center; gap:3mm; justify-content:center; }
+  .orn::before, .orn::after { content:""; height:1px; width:20mm; background:var(--gold); }
+  .zq { font-size:14px !important; margin:1mm 0 !important; line-height:1.45 !important; }
+  .kaki { margin-top:auto; border-top:1.5px solid var(--gold); padding-top:1.6mm; text-align:center; font-size:12px; color:#333; letter-spacing:.02em; }
+  .kaki b { color:var(--ink); }
 </style>
 </head>
 <body>
@@ -58,10 +65,10 @@
 
   <div class="meta">
     <div class="to">Kepada : <span>&nbsp;</span></div>
-    <div>Tarikh : Jumaat, 4 Disember 2026</div>
+    <div class="rujuk"><div>Ruj. Kami : AKS/PS/2027/01</div><div>Tarikh : Jumaat, 4 Disember 2026</div></div>
   </div>
 
-  <p style="margin-top:3mm">Tuan/Puan,</p>
+  <p style="margin-top:2mm">Tuan/Puan,</p>
   <h1>Perkara : KEPERLUAN PERSEKOLAHAN SESI 2027</h1>
 
   <p>Bagi tahun <b>2027</b>, Asrama Kasih Sayang menempatkan serta mengurus pendidikan <span class="hl">205 orang anak-anak yatim dan asnaf</span> secara <b>PERCUMA</b>, dengan sokongan tenaga pengajar yang berkhidmat secara sukarela.</p>
@@ -103,10 +110,14 @@
   <div class="foot2">
     <img class="sig" src="aset/tandatangan.png" alt="Yang benar, Zainal Abidin Bin Haji Abu Samah, Pengetua Asrama Kasih Sayang">
     <div class="ziarah">
+      <div class="orn">✦</div>
       <p class="zq">“Datanglah ziarah, lihat sendiri senyuman anak-anak yatim &amp; asnaf <b>Asrama Kasih Sayang</b> di sini.”</p>
-      <div class="web">www.asrama-kasihsayang.com</div>
+      <div class="orn">✦</div>
     </div>
   </div>
+  <footer class="kaki">
+    <b>Asrama Kasih Sayang</b> &nbsp;·&nbsp; www.asrama-kasihsayang.com &nbsp;·&nbsp; TikTok / Facebook : Asrama Kasih Sayang
+  </footer>
 </div>
 </body>
 </html>
