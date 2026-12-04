@@ -306,3 +306,6 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 - Kekuatan ayat lama (kekal): "3 tahun lepas terakhir ganti persalinan penuh", kos seorang pelajar, "sehelai baju pun", ilmu mengalir, "sebaya anak2 sahabat", "sesi sekolah baru akan dibuka".
 - Kelemahan ayat lama (elak): kira-kira tak sepadan (RM211×112=RM23,632 vs surat RM23,634; RM192×112=RM21,504 vs RM21,534; RM214×104=RM22,256 vs RM22,312; RM224×98=RM21,952 vs RM21,940), dua akaun dalam satu mesej, bergantung pada link katalog, campur hajat lain (musolla), "Bagilah sumbangan", "jariah", "Lillahitaala sumbangan".
 - Pelan: (1) surat + ayat + poster; (2) kemas kini "XX/93 anak dah ditaja"; (3) bilas "tinggal X anak"; (4) video anak cuba kasut/baju baru + terima kasih.
+
+- Cerita dalam ayat: realistik & selamat sahaja (cth. cikgu ukur saiz kasut, anak tanya bila sekolah buka). Elak cerita yang boleh jadi isu (cth. kasut koyak diikat getah — boleh nampak macam anak diabaikan).
+- Ayat blast bersama poster/surat: sasaran ≤ ~450 aksara termasuk akaun, supaya tiada "Read more".
