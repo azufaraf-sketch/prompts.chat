@@ -18,26 +18,29 @@
   .to { line-height:1.3; }
   .to span { display:inline-block; width:62mm; border-bottom:1px solid #555; }
   h1 { font-size:16.5px; margin:3mm 0 2.5mm; text-decoration:underline; letter-spacing:.01em; }
-  p { font-size:13.2px; line-height:1.42; margin:0 0 2.2mm; text-align:justify; }
+  p { font-size:13.2px; line-height:1.38; margin:0 0 2mm; text-align:justify; }
   ul { margin:0 0 2.2mm 5mm; padding:0; font-size:13.2px; line-height:1.45; }
   .hl { color:var(--accent); font-weight:700; }
   table { width:100%; border-collapse:collapse; font-size:13.8px; margin:2.5mm 0 2mm; font-variant-numeric:tabular-nums; }
-  th, td { border:1px solid #9a9a9a; padding:1.1mm 2.4mm; }
+  th, td { border:1px solid #9a9a9a; padding:0.9mm 2.4mm; }
   th { background:#efeae0; text-align:left; }
   tbody td:nth-child(2) { font-weight:700; }
   td.n, th.n { text-align:right; }
   td.c, th.c { text-align:center; }
   .total { display:flex; justify-content:flex-end; margin-top:1mm; }
   .total div { background:#111; color:#fff; font-weight:800; font-size:14.5px; padding:2.2mm 5mm; letter-spacing:.02em; }
-  .kos { display:grid; grid-template-columns:1fr 1fr; gap:4mm; margin:3mm 0 2.5mm; }
+  .kos { display:grid; grid-template-columns:1fr 1fr; gap:4mm; margin:2mm 0 2.2mm; }
   .kos div { border:2px solid var(--accent); background:#f4eefa; border-radius:6px; padding:1.8mm 3mm; text-align:center; font-size:13.5px; font-weight:600; }
   .kos b { font-weight:900; }
   .kos big { display:block; font-size:30px; font-weight:900; color:var(--accent); line-height:1.15; }
   .kos small { display:block; font-size:11.5px; font-weight:600; color:#333; letter-spacing:0; }
+  .ajak { text-align:center; font-size:15px; font-style:italic; font-weight:600; color:var(--accent); margin:2.6mm 0 0; padding:0 6mm; }
+  .ajak::before, .ajak::after { content:"✦"; color:var(--gold); font-style:normal; margin:0 2.5mm; }
+  .ajak b { font-weight:900; }
   .murid { text-align:center; font-size:14.5px; font-weight:600; margin:0 0 2.6mm; }
   .murid b { color:var(--accent); }
   .sign { margin-top:2mm; font-size:13.2px; line-height:1.5; }
-  .sigspace { height:10mm; width:60mm; border-bottom:1px dotted #555; margin:2mm 0 1.5mm; }
+  .sigspace { height:9mm; width:60mm; border-bottom:1px dotted #555; margin:2mm 0 1.5mm; }
   .foot { margin-top:4mm; font-size:10.5px; color:#555; border-top:1px solid var(--line); padding-top:2mm; }
 </style>
 </head>
@@ -50,7 +53,7 @@
   </div>
 
   <div class="meta">
-    <div class="to">Kepada :<br><span>&nbsp;</span><br><span>&nbsp;</span></div>
+    <div class="to">Kepada : <span>&nbsp;</span></div>
     <div>Tarikh : 3 Disember 2026</div>
   </div>
 
@@ -85,6 +88,7 @@
   </table>
   <div class="total"><div>JUMLAH KESELURUHAN DIPERLUKAN : RM25,079.00</div></div>
 
+  <p class="ajak">Tajalah walaupun untuk <b>seorang pelajar</b> anak yatim &amp; asnaf Asrama Kasih Sayang dalam menuntut ilmu</p>
   <div class="kos">
     <div>Anggaran kos seorang pelajar <b>LELAKI</b><big>RM255</big></div>
     <div>Anggaran kos seorang pelajar <b>PEREMPUAN</b><big>RM286</big></div>
