@@ -8,6 +8,9 @@ Guna fail ini setiap kali minta ayat baru supaya gaya kekal sama tapi ayat senti
 - Pembaca: penyantun lama (WhatsApp peribadi) atau pelanggan saluran broadcast.
 - Panggilan: Tn Haji, Tuan, Kak, Ustaz, atau nama (Tuan Ridzuan, Kak Saudah, Tuan Mansor).
 
+## 0. AYAT WAJIB (setiap ayat ajakan)
+Mesti ada ayat jualan penuh: "Bantulah dengan *beli produk Asrama kami ataupun sumbangan ikhlas,* hasilnya untuk tujuan kebajikan." — jangan buang walaupun nak pendekkan ayat.
+
 ## 2. Suara
 - Melayu perbualan, sentuhan Kedah yang lembut: *depa, kami cikgu-cikgu, ni, tu, sikit, dah*.
 - 3–5 perenggan pendek. Bercerita, sayu, tapi tak manipulatif.
