@@ -28,7 +28,7 @@
   .hijri { display:inline-block; margin-top:10px; font-size:22px; font-weight:800; letter-spacing:.3em; color:var(--navy); background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold)); padding:8px 26px; border-radius:999px; }
   .sub { font-family:"Cormorant Garamond", serif; font-style:italic; font-size:30px; color:#e9e2cf; margin-top:14px; }
 
-  .photo { position:relative; margin-top:30px; height:470px; border-radius:22px; overflow:hidden; border:3px solid var(--gold); box-shadow:0 20px 50px rgba(0,0,0,.45); }
+  .photo { position:relative; margin-top:26px; height:440px; border-radius:22px; overflow:hidden; border:3px solid var(--gold); box-shadow:0 20px 50px rgba(0,0,0,.45); }
   .photo img { width:100%; height:100%; object-fit:cover; object-position:50% 38%; display:block; }
   .photo .tag { position:absolute; top:20px; left:20px; background:rgba(13,27,46,.86); border:1.5px solid var(--gold); color:var(--gold2); font-weight:800; font-size:21px; letter-spacing:.06em; padding:10px 18px; border-radius:10px; }
   .photo .cap { position:absolute; left:0; right:0; bottom:0; padding:70px 28px 22px; background:linear-gradient(180deg, transparent, rgba(8,16,30,.92)); font-size:25px; font-weight:700; line-height:1.35; }
@@ -38,20 +38,25 @@
   .photo-wrap { position:relative; }
   .round-cap { position:absolute; right:0; bottom:-44px; width:260px; text-align:center; font-family:"Cormorant Garamond", serif; font-style:italic; font-size:24px; color:var(--gold2); }
 
-  .card { margin-top:64px; background:var(--cream); color:var(--ink); border-radius:22px; padding:26px 34px; display:grid; grid-template-columns:1fr auto; align-items:center; gap:24px; border:2px solid var(--gold); }
+  .card { margin-top:56px; background:var(--cream); color:var(--ink); border-radius:22px; padding:16px 40px 16px; display:grid; row-gap:8px; grid-template-columns:1fr auto; align-items:center; gap:24px; border:2px solid var(--gold); }
   .card .k { font-size:19px; font-weight:800; letter-spacing:.2em; color:var(--red); }
   .card .t { font-family:"Cormorant Garamond", serif; font-weight:700; font-size:40px; line-height:1.1; margin-top:6px; }
   .card .m { font-size:22px; font-weight:600; margin-top:8px; color:#3a4660; }
   .price { text-align:center; }
   .price small { display:block; font-size:16px; font-weight:700; letter-spacing:.12em; color:#6b7590; }
-  .price b { display:block; font-size:72px; font-weight:900; color:var(--red); line-height:1; margin-top:4px; }
+  .price b { display:block; font-size:68px; font-weight:900; color:var(--red); line-height:1; margin-top:4px; }
 
-  .cta { margin-top:26px; text-align:center; }
+  .cta { margin-top:18px; text-align:center; }
   .cta .a { font-size:29px; font-weight:800; line-height:1.3; }
   .cta .a span { color:var(--gold2); }
-  .cta .b { display:inline-block; margin-top:14px; font-family:"Cormorant Garamond", serif; font-style:italic; font-weight:700; font-size:30px; color:var(--navy); background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold)); padding:6px 34px; border-radius:999px; }
+  .cta .b { display:inline-block; margin-top:10px; font-family:"Cormorant Garamond", serif; font-style:italic; font-weight:700; font-size:30px; color:var(--navy); background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold)); padding:6px 34px; border-radius:999px; }
   .doa { margin-top:auto; text-align:center; font-family:"Cormorant Garamond", serif; font-style:italic; font-size:25px; color:#e9e2cf; line-height:1.35; }
   .foot { margin-top:14px; text-align:center; font-size:17px; letter-spacing:.08em; color:#aab4c8; border-top:1px solid rgba(217,178,95,.45); padding-top:12px; }
+  .foods { display:flex; gap:28px; justify-content:center; }
+  .fd { display:flex; flex-direction:column; align-items:center; gap:6px; }
+  .fd svg { width:92px; height:92px; filter:drop-shadow(0 4px 8px rgba(0,0,0,.15)); }
+  .fd span { font-size:17px; font-weight:800; color:#14213a; white-space:nowrap; }
+  .card .t { font-size:34px !important; }
 </style>
 </head>
 <body>
@@ -76,11 +81,8 @@
   </div>
 
   <div class="card">
-    <div>
-      <div class="k">IFTAR PUASA SUNAT KHAMIS</div>
-      <div class="t">Kuih Samosa &amp; Buah Tembikai</div>
-      <div class="m">untuk anak-anak yatim &amp; asnaf, petang ini</div>
-    </div>
+    <div class="k" style="grid-column:1/-1;text-align:center">IFTAR PUASA SUNAT KHAMIS · PETANG INI</div>
+    <div class="foods"><div class="fd"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="58" fill="#fdecc8"/><ellipse cx="60" cy="96" rx="40" ry="7" fill="#e7cf9f"/><path d="M22 90 L58 24 L96 88 Z" fill="#e9a23b"/><path d="M58 24 L96 88 L70 92 Z" fill="#c97d1f"/><path d="M30 86 L58 34 M40 88 L62 44 M50 89 L66 56" stroke="#f6c66b" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="48" cy="70" r="2.5" fill="#a8641a"/><circle cx="62" cy="62" r="2" fill="#a8641a"/><circle cx="74" cy="76" r="2.5" fill="#a8641a"/></svg><span>Kuih Samosa</span></div><div class="fd"><svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="58" fill="#e3f4df"/><path d="M14 52 A46 46 0 0 0 106 52 Z" fill="#2f8f3a"/><path d="M20 52 A40 40 0 0 0 100 52 Z" fill="#c8f0b0"/><path d="M25 52 A35 35 0 0 0 95 52 Z" fill="#ec3b4d"/><g fill="#2a1a1a"><ellipse cx="45" cy="62" rx="2.4" ry="3.6"/><ellipse cx="60" cy="70" rx="2.4" ry="3.6"/><ellipse cx="75" cy="62" rx="2.4" ry="3.6"/><ellipse cx="52" cy="78" rx="2.2" ry="3.2"/><ellipse cx="68" cy="78" rx="2.2" ry="3.2"/></g></svg><span>Buah Tembikai</span></div></div>
     <div class="price"><small>ANGGARAN</small><b>RM400</b></div>
   </div>
 
