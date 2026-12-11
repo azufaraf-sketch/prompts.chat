@@ -2192,7 +2192,22 @@ function T(d,i){const typed=namaEl.value.trim();const pick=NAMES[order[i%order.l
 const n=typed||pick[0];const pv=pEl.value.trim()||(typed?typed.split(" ")[0]:pick[1]);
 return d.text.split("{NAMA}").join(n).split("{P}").join(pv)}
 const FLOWS=[
-{title:"SET DOA 1 REJAB · susunan hantar (salin setiap ayat)", steps:[
+{title:"SET DOA 1 REJAB · VERSI 2 (lebih sembang & menyentuh)", steps:[
+ {type:"sticker", icon:"🕌", label:"Stiker Salam Jumaat"},
+ {type:"text", text:`{NAMA}.. salam Jumaat 🥹
+
+Semalam masuk 1 Rejab.. saya terfikir, apa hadiah terbaik untuk {P}?
+
+Anak2 ni jawab dengan cara depa.. tengoklah ni ya {P}..`},
+ {type:"photo", icon:"📄", label:"Gambar kertas doa\nada nama {NAMA}\n1 Rejab 1448H"},
+ {type:"video", icon:"▶", label:"Video khatam\nmalam 1 Rejab"},
+ {type:"text", text:`Malam tadi depa khatam 30 juzuk, lepas tu angkat tangan berdoa.. nama {P} ada dalam kertas tu. Allahuakbar, sebak saya 🥹
+
+*Moga Allah jaga {P} sekeluarga sepanjang Rejab ni, dan sampaikan kita semua ke Ramadan dalam keadaan sihat.*
+
+Aamiin 🤲`}
+]},
+{title:"SET DOA 1 REJAB · VERSI 1", steps:[
  {type:"sticker", icon:"🕌", label:"Stiker Salam Jumaat"},
  {type:"text", text:`{NAMA}.. salam Jumaat, salam 1 Rejab 🥹
 
