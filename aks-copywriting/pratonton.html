@@ -50,6 +50,17 @@ button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .names{display:flex;gap:10px;flex-wrap:wrap}.names label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--muted);flex:1;min-width:140px}.names input{font:inherit;font-size:1rem;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bubble);color:var(--fg)}
 .raw summary{cursor:pointer;font-size:.88rem;font-weight:700;color:var(--accent);padding:4px 0}
 .rawtext{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14.5px;line-height:1.4;background:var(--bubble);color:var(--fg);border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:6px;user-select:all;-webkit-user-select:all}
+.flowchat{background:var(--chat);border:1px solid var(--line);border-radius:14px;padding:14px 12px;display:flex;flex-direction:column;gap:10px}
+.fstep{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.fnum{font-size:.75rem;font-weight:800;color:var(--muted);letter-spacing:.06em}
+.media-tile{width:62%;max-width:260px;border-radius:10px;display:grid;place-items:center;text-align:center;padding:14px;font-weight:700;font-size:.85rem;line-height:1.35}
+.media-tile.sticker{background:transparent;border:2px dashed var(--line);color:var(--fg);aspect-ratio:1/1;max-width:120px;padding:8px}
+.media-tile.sticker b{font-size:42px;display:block}
+.media-tile.photo{background:#f4efe3;color:#333;border:1px solid var(--line);aspect-ratio:4/3;max-width:200px}
+.media-tile.video{background:#1d2b23;color:#fff;aspect-ratio:4/3;max-width:200px}
+.media-tile b{font-size:30px;display:block;margin-bottom:6px}
+.fstep .bubble{max-width:92%}
+.fstep .actions{justify-content:flex-end}
 textarea.fallback{width:100%;min-height:120px;font:inherit;font-size:.85rem}
 </style>
 
@@ -67,6 +78,7 @@ textarea.fallback{width:100%;min-height:120px;font:inherit;font-size:.85rem}
     <div class="actions"><button id="rawak" type="button" class="alt">Tukar nama rawak</button></div>
     <p class="status">Biar kosong: setiap draf guna nama rawak yang berbeza. Taip nama: semua draf guna nama tu. Contoh: "Tuan Haji Hamid" + "Tuan Haji".</p>
   </section>
+  <div id="flows" class="wrap" style="padding:0"></div>
   <main id="list" class="wrap" style="padding:0"></main>
 </div>
 
@@ -2179,7 +2191,49 @@ shuffle();
 function T(d,i){const typed=namaEl.value.trim();const pick=NAMES[order[i%order.length]];
 const n=typed||pick[0];const pv=pEl.value.trim()||(typed?typed.split(" ")[0]:pick[1]);
 return d.text.split("{NAMA}").join(n).split("{P}").join(pv)}
+const FLOWS=[
+{title:"SET DOA 1 REJAB · susunan hantar (salin setiap ayat)", steps:[
+ {type:"sticker", icon:"🕌", label:"Stiker Salam Jumaat"},
+ {type:"text", text:`{NAMA}.. salam Jumaat, salam 1 Rejab 🥹
+
+Malam tadi malam pertama bulan Rejab.. anak2 yatim asnaf kami sambut dengan *khatam 30 juzuk Al-Quran.*
+
+Sebelum tu, saya nak tunjuk ni dulu ya {P}..`},
+ {type:"photo", icon:"📄", label:"Gambar kertas doa\nada nama {NAMA}\n1 Rejab 1448H"},
+ {type:"video", icon:"▶", label:"Video khatam\nmalam 1 Rejab"},
+ {type:"text", text:`Allahuakbar.. kali ni kertas doa tu tertulis *1 Rejab 1448H.*
+
+Insya-Allah nama {P} antara yang pertama didoakan anak2 di bulan Rejab ni 🥹
+
+*Ya Allah, berkatilah {P} sekeluarga di bulan Rejab & Syaaban, dan sampaikanlah mereka ke Ramadan dalam keadaan sihat, tenang & dimurahkan rezeki.*
+
+Aamiin ya Rabbal 'Alamin 🤲`}
+]}
+];
+const flowsEl=document.getElementById("flows");
+function copyText(out,st,host){navigator.clipboard.writeText(out).then(()=>{st.textContent="Dah disalin."}).catch(()=>{let ta=host.querySelector("textarea");if(!ta){ta=document.createElement("textarea");ta.className="fallback";ta.readOnly=true;host.appendChild(ta)}ta.value=out;ta.focus();ta.select();st.textContent="Tekan lama pada kotak, pilih Salin."})}
+function renderFlows(){
+ flowsEl.innerHTML="";
+ FLOWS.forEach((f,fi)=>{
+  const h=document.createElement("h2");h.className="group";h.textContent=f.title;flowsEl.appendChild(h);
+  const chat=document.createElement("section");chat.className="flowchat";flowsEl.appendChild(chat);
+  f.steps.forEach((st,si)=>{
+   const step=document.createElement("div");step.className="fstep";
+   const num='<div class="fnum">'+["①","②","③","④","⑤","⑥","⑦"][si]+'</div>';
+   if(st.type==="text"){
+     const txt=T({text:st.text},0);
+     step.innerHTML=num+'<div class="bubble">'+waToHtml(txt)+'<span class="time">'+txt.length+' aksara</span></div><div class="actions"><button type="button" data-mode="wa">Salin → WhatsApp</button><button type="button" data-mode="tg" class="alt">Salin → Telegram</button><span class="status"></span></div>';
+     step.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{const tg=b.dataset.mode==="tg";copyText(tg?"```\n"+txt+"\n```":txt,step.querySelector(".status"),step)}));
+   } else {
+     const lab=T({text:st.label},0).split("\n").map(esc).join("<br>");
+     step.innerHTML=num+'<div class="media-tile '+st.type+'"><div><b>'+st.icon+'</b>'+lab+'</div></div>';
+   }
+   chat.appendChild(step);
+  });
+ });
+}
 function render(){
+renderFlows();
 list.innerHTML="";
 DRAFTS.forEach((d,i)=>{
   const txt=T(d,i);
