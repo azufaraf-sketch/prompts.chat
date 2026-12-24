@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Draf Prompt Poster</title>
+<meta name="claude:search" content="Senarai prompt untuk menjana poster program asrama, disusun ikut tarikh dengan yang terbaru di atas. Setiap prompt ada butang salin untuk ditampal ke alat AI lain. Kad gelap hijau dengan tulisan jelas, sesuai dibaca di telefon.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f1ea,#101714);--card:light-dark(#fff,#18221d);--ink:light-dark(#17201b,#e8efe9);--mut:light-dark(#5b665f,#9fb0a6);--ac:light-dark(#1f6b4a,#6fd39b);--line:light-dark(#dcd8cc,#2a3831)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--ac);color:light-dark(#fff,#0d1511);padding:22px 16px}
+header h1{margin:0 auto;max-width:860px;font-size:32px;line-height:1.05}
+header p{margin:6px auto 0;max-width:860px;opacity:.9}
+main{max-width:860px;margin:0 auto;padding:16px}
+h2{font-size:20px;margin:28px 0 10px;color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 14px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card .m{color:var(--mut);font-size:14px;margin:0 0 10px}
+pre{white-space:pre-wrap;word-break:break-word;font:15px/1.55 "Nunito Sans",system-ui,sans-serif;margin:0;max-height:260px;overflow:auto;border-top:1px solid var(--line);padding-top:10px}
+pre.open{max-height:none}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button{font:700 15px "Nunito Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--ac);background:var(--ac);color:light-dark(#fff,#0d1511);cursor:pointer}
+button.alt{background:transparent;color:var(--ac)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+</style></head><body>
+<header><h1>Draf Prompt Poster</h1><p>Terbaru di atas. Tekan "Salin prompt", kemudian tampal ke Claude atau ChatGPT bersama gambar.</p></header>
+<main id="list"></main>
+<script>
+{
+const R=`PERATURAN WAJIB
+- Gunakan gambar asal sahaja. Jangan lukis semula, jangan ubah dan jangan jana wajah anak-anak dengan AI. Hanya crop, susun dan laras cahaya sedikit.
+- Kalau ada watermark lama pada gambar, crop atau zoom supaya hilang.
+- Jangan masukkan nombor akaun bank, kod QR atau nombor telefon.
+- Jangan guna perkataan sedekah, zakat, infak, wakaf, derma, dana, tabung atau kutipan.`;
+const G=[
+{g:"Iftar Khamis 24/12 (14 Rejab) · Kuih kasturi & buah lai RM400",p:[
+{t:"Prompt 1 · Elegan senja (navy & emas)",m:"3 gambar: anak-anak (utama), kuih kasturi, buah lai",x:`Tolong buatkan poster dalam HTML untuk program berbuka puasa sunat di Asrama Kasih Sayang, kemudian render jadi PNG.
+
+SAIZ
+- Poster utama: 9:16 menegak, 1080 × 1920 px (WhatsApp Status & TikTok).
+- Kalau boleh, buat juga versi 4:5, 1080 × 1350 px.
+
+GAMBAR (saya lampirkan 3 keping)
+1. Gambar utama anak-anak: bahagian atas, kira-kira 45% ketinggian poster. Bucu bawah lengkung atau gradient lembut ke warna latar.
+2. Gambar kuih kasturi: bingkai bulat/bucu lengkung, tengah sebelah kiri.
+3. Gambar buah lai: bingkai sama saiz, tengah sebelah kanan.
+
+${R}
+
+TEKS (Bahasa Melayu, ejaan mesti tepat)
+- Label kecil atas: "Khamis · 14 Rejab 1448H · 24 Disember 2026"
+- Tajuk besar: "Iftar Puasa Sunat"
+- Subtajuk: "Anak-anak Yatim & Asnaf Asrama Kasih Sayang"
+- Bawah gambar kuih: "Kuih Kasturi"
+- Bawah gambar buah: "Buah Lai"
+- Lencana harga menonjol: "Anggaran RM400"
+- Ajakan: "Sudi sama-sama jamu mereka berbuka petang ini?"
+- Kecil (wajib): "Beli produk Asrama kami ataupun sumbangan ikhlas, hasilnya untuk tujuan kebajikan."
+- Paling bawah: "Asrama Kasih Sayang · Sungai Petani, Kedah"
+
+SUSUNAN (atas ke bawah)
+1. Gambar utama + label tarikh
+2. Tajuk & subtajuk
+3. Dua gambar juadah bersebelahan + nama
+4. Lencana "Anggaran RM400"
+5. Ayat ajakan
+6. Ayat wajib (kecil) & nama Asrama
+Versi 9:16: biarkan ruang kosong ~150 px di atas dan bawah.
+
+GAYA
+- Tema senja menjelang Maghrib: latar navy ke ungu lembut, aksen emas.
+- Corak geometri Islamik halus di latar.
+- Fon tajuk elegan (Playfair Display / Cormorant, nombor lining). Fon teks jelas (Poppins / Inter).
+- Kontras tinggi, mudah dibaca di telefon, tidak terlalu padat.
+
+HASIL
+- PNG 9:16 dan 4:5. Semak ejaan. Tiada teks terpotong atau bertindih.`},
+{t:"Prompt 2 · Ceria & fokus juadah (krim, hijau, oren)",m:"3 gambar: kuih kasturi & buah lai (utama), anak-anak (kecil)",x:`Tolong buatkan poster dalam HTML, kemudian render jadi PNG saiz 9:16 menegak (1080 × 1920 px), untuk iftar puasa sunat anak-anak yatim dan asnaf Asrama Kasih Sayang.
+
+GAMBAR (3 keping): kuih kasturi, buah lai, anak-anak.
+- Gambar kuih kasturi dan buah lai jadi tumpuan, besar di tengah, bertindih sedikit macam atas meja.
+- Gambar anak-anak dalam bingkai bulat sederhana di atas kanan, macam "pelekat" dengan bayang lembut.
+
+${R}
+
+TEKS (Bahasa Melayu, ejaan tepat)
+- "Salam Khamis Pertengahan Rejab"
+- Tajuk besar, gaya tulisan tangan ceria: "Juadah Berbuka Hari Ini"
+- Label: "Kuih Kasturi" dan "Buah Lai"
+- Lencana bulat oren: "RM400"
+- "Jom sama-sama jamu anak-anak yatim & asnaf berbuka puasa sunat"
+- Kecil (wajib): "Beli produk Asrama kami ataupun sumbangan ikhlas, hasilnya untuk tujuan kebajikan."
+- "Asrama Kasih Sayang"
+
+GAYA
+- Latar krim lembut, aksen hijau pucuk pisang dan oren keemasan.
+- Hiasan kecil daun & titik ringan. Mesra, macam poster kedai kuih.
+- Fon tajuk bulat ceria (Baloo 2 / Fredoka). Fon teks jelas (Nunito).
+- Ruang kosong ~150 px di atas dan bawah.`},
+{t:"Prompt 3 · Minimalis gambar penuh (menyentuh hati)",m:"1 gambar: anak-anak berbuka / menunggu azan",x:`Tolong buatkan poster dalam HTML, kemudian render jadi PNG saiz 9:16 menegak (1080 × 1920 px).
+
+GAMBAR (1 keping): anak-anak sedang berbuka atau menunggu azan.
+- Gambar memenuhi seluruh poster.
+- Lapisan gradient gelap dari bawah (~55% ketinggian) supaya teks jelas.
+- Nada warna hangat waktu senja.
+
+${R}
+
+TEKS (putih & emas, di bahagian bawah, Bahasa Melayu)
+- Kecil, jarak huruf lebar: "KHAMIS · 14 REJAB 1448H"
+- Besar, serif elegan: "Mereka Berpuasa Hari Ini"
+- Garisan emas nipis sebagai pemisah
+- "Juadah berbuka: Kuih Kasturi & Buah Lai"
+- "Anggaran RM400"
+- Italik: "Sudi sama-sama jamu mereka berbuka?"
+- Kecil (wajib): "Beli produk Asrama kami ataupun sumbangan ikhlas, hasilnya untuk tujuan kebajikan."
+- "Asrama Kasih Sayang"
+
+GAYA
+- Sangat minimalis: tiada corak, ikon atau kotak. Biar gambar bercerita.
+- Serif (Cormorant Garamond, nombor lining) untuk tajuk; sans-serif nipis untuk teks kecil.
+- Rata tengah, banyak ruang bernafas. Ruang kosong ~180 px di paling bawah.`}
+]}
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const L=document.getElementById('list');
+L.innerHTML=G.map((g,gi)=>`<h2>${esc(g.g)}</h2>`+g.p.map((p,pi)=>`<div class="card"><h3>${esc(p.t)}</h3><p class="m">Gambar: ${esc(p.m)}</p><pre id="p${gi}-${pi}">${esc(p.x)}</pre><div class="row"><button data-c="p${gi}-${pi}">Salin prompt</button><button class="alt" data-o="p${gi}-${pi}">Buka penuh</button></div></div>`).join('')).join('');
+L.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.o){const el=document.getElementById(b.dataset.o);el.classList.toggle('open');b.textContent=el.classList.contains('open')?'Tutup':'Buka penuh';return}
+const t=document.getElementById(b.dataset.c).textContent;
+try{await navigator.clipboard.writeText(t);b.textContent='Disalin ✓'}catch{const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.c));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Tekan & salin'}
+setTimeout(()=>b.textContent='Salin prompt',1800)});
+}
+</script>
+</body></html>

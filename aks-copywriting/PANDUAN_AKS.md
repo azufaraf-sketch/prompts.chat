@@ -318,3 +318,6 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 Setiap kali cikgu minta prompt poster, beri **3 prompt dengan gaya berbeza** (contoh: elegan navy-emas, ceria fokus juadah, minimalis gambar penuh menyentuh hati). Jangan ulang gaya yang sama antara prompt atau dari hari sebelumnya.
 
 Peraturan tetap dalam setiap prompt: gambar asal sahaja (jangan jana/ubah wajah anak-anak), tiada akaun bank/QR/nombor telefon, tiada perkataan terlarang, ayat wajib kecil, saiz 9:16 (1080×1920) dengan ruang selamat atas/bawah, nyatakan bilangan gambar dan susunan.
+
+
+**Penghantaran:** prompt poster TIDAK ditulis dalam chat. Masukkan ke draf poster yang berasingan: `prompt_poster.html` (artifact "Draf Prompt Poster", https://claude.ai/artifact/VyfddYuzNFuS2YMKU1WUGh, slug eaa95755-07c5-44dd-a948-ea4dc6f5c442). Draf copywriting kekal di `pratonton.html` ("Draf Mesej AKS"). Kumpulan terbaru di atas. Dalam chat, beri pautan sahaja dan nota ringkas.
