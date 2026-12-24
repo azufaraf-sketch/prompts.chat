@@ -312,3 +312,9 @@ Cikgu bagi: tarikh/waktu, menu + harga seunit (atau jumlah). Claude kira sendiri
 
 - Cerita dalam ayat: realistik & selamat sahaja (cth. cikgu ukur saiz kasut, anak tanya bila sekolah buka). Elak cerita yang boleh jadi isu (cth. kasut koyak diikat getah — boleh nampak macam anak diabaikan).
 - Ayat blast bersama poster/surat: sasaran ≤ ~450 aksara termasuk akaun, supaya tiada "Read more".
+
+## 12. Prompt poster: sentiasa 3 prompt berlainan
+
+Setiap kali cikgu minta prompt poster, beri **3 prompt dengan gaya berbeza** (contoh: elegan navy-emas, ceria fokus juadah, minimalis gambar penuh menyentuh hati). Jangan ulang gaya yang sama antara prompt atau dari hari sebelumnya.
+
+Peraturan tetap dalam setiap prompt: gambar asal sahaja (jangan jana/ubah wajah anak-anak), tiada akaun bank/QR/nombor telefon, tiada perkataan terlarang, ayat wajib kecil, saiz 9:16 (1080×1920) dengan ruang selamat atas/bawah, nyatakan bilangan gambar dan susunan.
